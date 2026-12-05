@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AK Fabrics – Men’s & Women’s Clothing and Accessories</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f9;--ink:#1d2b53;--text:#2a2f3d;--gold:#f2b134;--rose:#c2415d;--card:#fff;--line:#d9dde6;--muted:#5d6577;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10162b;--ink:#f2b134;--text:#e6e8f0;--card:#1a2340;--line:#2d3961;--muted:#a3abc4}}
+:root[data-theme="dark"]{--bg:#10162b;--ink:#f2b134;--text:#e6e8f0;--card:#1a2340;--line:#2d3961;--muted:#a3abc4}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;color:var(--ink);line-height:1.15;margin:0 0 .5em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{max-width:1080px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font-family:"Bodoni Moda",Georgia,serif;font-weight:700;font-size:1.5rem;color:var(--ink);text-decoration:none}
+.logo span{color:var(--rose)}
+nav{display:flex;gap:4px}
+nav a{padding:8px 14px;border-radius:99px;text-decoration:none;font-weight:500}
+nav a.on{background:var(--ink);color:var(--bg)}
+main{max-width:1080px;margin:auto;padding:0 20px 56px}
+.page{display:none}.page.on{display:block}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:48px 0}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem)}
+.hero p{max-width:46ch;color:var(--muted);font-size:1.1rem}
+.btn{display:inline-block;background:var(--rose);color:#fff;border:0;padding:12px 24px;border-radius:6px;font:500 1rem "DM Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px;padding:10px 22px}
+.weave{aspect-ratio:1;border-radius:4px;background:
+ repeating-linear-gradient(0deg,rgba(242,177,52,.9) 0 10px,transparent 10px 40px),
+ repeating-linear-gradient(90deg,rgba(194,65,93,.85) 0 10px,transparent 10px 40px),
+ repeating-linear-gradient(0deg,rgba(255,255,255,.12) 0 2px,transparent 2px 6px),#1d2b53;
+ box-shadow:12px 12px 0 var(--gold)}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:16px 0 48px}
+.cat{padding:28px 22px;min-height:150px;border-radius:4px;text-decoration:none;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
+.cat h3{color:#fff;margin:0;font-size:1.6rem}
+.cat p{margin:4px 0 0;opacity:.9}
+.c1{background:#1d2b53}.c2{background:#c2415d}.c3{background:#2f6f6a}
+h2.sec{font-size:2rem;margin-top:8px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.post{aspect-ratio:1;border-radius:4px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}
+.post b{font:700 1.9rem/1.1 "Bodoni Moda",Georgia,serif}
+.post small{font-size:.9rem;opacity:.95}
+.p1{background:linear-gradient(135deg,#1d2b53,#3b4f95)}
+.p2{background:repeating-linear-gradient(45deg,#c2415d 0 14px,#a8324b 14px 28px)}
+.p3{background:#f2b134;color:#1d2b53}
+.note{color:var(--muted);font-size:.9rem;margin-top:10px}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:48px 0 0;padding-top:32px;border-top:1px solid var(--line)}
+.why h3{font-size:1.2rem}.why p{margin:0;color:var(--muted)}
+.phead{padding:40px 0 16px}.phead h1{font-size:clamp(2rem,5vw,3.2rem)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{background:var(--card);color:var(--text);border:1px solid var(--line);padding:8px 18px;border-radius:99px;font:500 .95rem "DM Sans",sans-serif;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.sw{height:170px;display:flex;align-items:flex-end;padding:10px}
+.sw span{background:var(--bg);color:var(--ink);font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:99px}
+.item div.b{padding:14px 16px 18px}
+.item h3{font-size:1.1rem;margin:0 0 4px}
+.item p{margin:0 0 10px;color:var(--muted);font-size:.92rem}
+.price{font-weight:700;color:var(--ink)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.info p{margin:0 0 14px}
+.info b{display:block;color:var(--ink)}
+label{display:block;font-weight:500;margin-bottom:14px}
+input,textarea,select{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--text);font:inherit}
+.ok{display:none;margin-top:14px;padding:12px 14px;border-left:4px solid #2f6f6a;background:var(--card)}
+footer{border-top:1px solid var(--line);text-align:center;padding:24px 20px;color:var(--muted);font-size:.9rem}
+.tick{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;font-weight:500;font-size:.9rem}.tick div{display:inline-block;padding:8px 0;animation:mq 30s linear infinite}.tick span{margin:0 28px}@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes bob{50%{transform:translateY(-12px) rotate(1.5deg)}}
+@keyframes pulse{50%{transform:scale(1.04)}}
+.hero>*{animation:rise .8s both}.hero>*:last-child{animation-delay:.2s}.weave{animation:bob 7s ease-in-out infinite}
+.item{animation:rise .5s both;transition:transform .25s,box-shadow .25s}.item:hover{transform:translateY(-6px);box-shadow:0 8px 0 var(--gold)}
+.sw{position:relative;justify-content:space-between}.tag{font-style:normal;background:var(--rose);color:#fff;font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:99px;animation:pulse 2s ease-in-out infinite;align-self:flex-start}
+.old{text-decoration:line-through;color:var(--muted);font-size:.9rem;margin-left:6px}
+.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:8px 0 48px}.offer{border:2px dashed var(--rose);border-radius:4px;padding:22px;background:var(--card);transition:transform .25s}.offer:hover{transform:rotate(-1deg) scale(1.02)}.offer b{display:block;font:700 2.2rem/1 "Bodoni Moda",Georgia,serif;color:var(--rose);margin-bottom:6px}.offer code{display:inline-block;margin-top:8px;background:var(--gold);color:#1d2b53;font-weight:700;padding:2px 10px;border-radius:4px}
+.cd{display:flex;gap:10px;margin:8px 0 24px}.cd div{background:var(--ink);color:var(--bg);min-width:64px;text-align:center;padding:8px;border-radius:4px;font:700 1.5rem "Bodoni Moda",Georgia,serif}.cd small{display:block;font:400 .7rem "DM Sans",sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:760px){.offers{grid-template-columns:1fr}.hero,.contact{grid-template-columns:1fr}.cats,.posts,.why{grid-template-columns:1fr}.weave{max-width:320px;box-shadow:8px 8px 0 var(--gold)}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#home">AK <span>Fabrics</span></a>
+<nav aria-label="Main"><a href="#home" data-p="home">Home</a><a href="#products" data-p="products">Products</a><a href="#contact" data-p="contact">Contact us</a></nav>
+</div></header>
+<div class="tick" aria-label="Current offers"><div><span>Flat 20% off on sarees</span><span>Buy 2 shirts, get 1 free</span><span>Free alterations on every garment</span><span>Accessories from ₹299</span><span>Festive sale ends 31 December</span><span>Flat 20% off on sarees</span><span>Buy 2 shirts, get 1 free</span><span>Free alterations on every garment</span><span>Accessories from ₹299</span><span>Festive sale ends 31 December</span></div></div>
+
+<main>
+<!-- HOME -->
+<section class="page" id="home">
+ <div class="hero">
+  <div>
+   <h1>Fabrics you feel. Clothes you live in.</h1>
+   <p>AK Fabrics is a family clothing shop for men and women, with the belts, scarves and bags to finish every outfit. Good cloth, honest prices, fitted to you.</p>
+   <a class="btn" href="#products">Shop the collection</a><a class="btn alt" href="#contact">Visit the shop</a>
+  </div>
+  <div class="weave" role="img" aria-label="Woven fabric pattern in indigo, gold and rose"></div>
+ </div>
+
+ <div class="cats">
+  <a class="cat c1" href="#products" data-f="Men"><h3>Men</h3><p>Shirts, trousers, kurtas</p></a>
+  <a class="cat c2" href="#products" data-f="Women"><h3>Women</h3><p>Sarees, kurtis, salwars</p></a>
+  <a class="cat c3" href="#products" data-f="Accessories"><h3>Accessories</h3><p>Belts, scarves, bags</p></a>
+ </div>
+
+ <h2 class="sec">Festive sale offers</h2>
+ <p style="margin:0;color:var(--muted)">Sale ends in</p>
+ <div class="cd" id="cd" aria-live="off"></div>
+ <div class="offers">
+  <div class="offer"><b>20% off</b>On all silk and cotton sarees.<br><code>SAREE20</code></div>
+  <div class="offer"><b>Buy 2 get 1</b>On men’s formal and casual shirts.<br><code>SHIRT3</code></div>
+  <div class="offer"><b>₹100 off</b>On any accessory when you spend ₹999 or more.<br><code>STYLE100</code></div>
+ </div>
+
+ <h2 class="sec">From our social media</h2>
+ <div class="posts">
+  <div class="post p1"><small>New arrivals</small><b>Fresh cotton for every season</b><small>AK Fabrics</small></div>
+  <div class="post p2"><small>Festive offer</small><b>Flat 20% off on sarees</b><small>This month at AK Fabrics</small></div>
+  <div class="post p3"><small>Finish the look</small><b>Belts, scarves and bags from ₹299</b><small>AK Fabrics</small></div>
+ </div>
+ <p class="note">These are the three Canva posts for the business. Replace each block with the exported Canva image if you want the original designs here.</p>
+
+ <div class="why">
+  <div><h3>Quality cloth</h3><p>We pick fabric by hand, so every garment holds its shape and colour after washing.</p></div>
+  <div><h3>Fitted to you</h3><p>Free basic alterations on every garment bought in the shop.</p></div>
+  <div><h3>Fair prices</h3><p>Everyday wear and wedding wear at prices a family can plan around.</p></div>
+ </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="page" id="products">
+ <div class="phead"><h1>Our products</h1><p style="color:var(--muted);margin:0">Choose a category to see what is in stock.</p></div>
+ <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+ <div class="grid" id="grid"></div>
+</section>
+
+<!-- CONTACT -->
+<section class="page" id="contact">
+ <div class="phead"><h1>Contact us</h1></div>
+ <div class="contact">
+  <div class="info">
+   <p><b>Address</b>AK Fabrics, Main Bazaar Road, [Your town, PIN code]</p>
+   <p><b>Phone / WhatsApp</b>+91 98765 43210</p>
+   <p><b>Email</b>hello@akfabrics.example</p>
+   <p><b>Opening hours</b>Monday to Saturday, 10 am to 9 pm<br>Sunday, 11 am to 6 pm</p>
+  </div>
+  <div>
+   <label>Your name<input id="n" autocomplete="name"></label>
+   <label>Phone or email<input id="e" autocomplete="email"></label>
+   <label>I am looking for
+    <select id="c"><option>Men’s clothing</option><option>Women’s clothing</option><option>Accessories</option><option>Something else</option></select></label>
+   <label>Message<textarea id="m" rows="4"></textarea></label>
+   <button class="btn" id="send" type="button">Send message</button>
+   <div class="ok" id="ok" role="status"></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer>© 2026 AK Fabrics. Men’s & women’s clothing and accessories.</footer>
+
+<script>
+var P=[
+["Men","Cotton formal shirt","Full sleeve, easy-iron cotton","₹899","linear-gradient(90deg,#9db4e0 0 50%,#b9c9eb 50%)","Shirts"],
+["Men","Slim-fit trousers","Stretch fabric, five colours","₹1,199","repeating-linear-gradient(90deg,#2b2f3a 0 6px,#363b49 6px 12px)","Trousers"],
+["Men","Festive kurta set","Straight kurta with pyjama","₹1,499","linear-gradient(135deg,#e6c36a,#c99a2a)","Ethnic"],
+["Men","Check casual shirt","Soft brushed cotton","₹999","repeating-linear-gradient(0deg,rgba(194,65,93,.6) 0 12px,transparent 12px 24px),repeating-linear-gradient(90deg,rgba(194,65,93,.6) 0 12px,transparent 12px 24px),#f1d9de","Shirts"],
+["Women","Silk saree","Zari border, blouse piece included","₹3,499","repeating-linear-gradient(90deg,#c2415d 0 40px,#f2b134 40px 46px)","Sarees"],
+["Women","Printed cotton kurti","Round neck, three-quarter sleeve","₹749","radial-gradient(circle at 20% 30%,#f2b134 0 6px,transparent 7px) 0 0/40px 40px,#2f6f6a","Kurtis"],
+["Women","Salwar suit set","Dupatta included, unstitched","₹1,899","linear-gradient(135deg,#7b4a9e,#b87ad6)","Ethnic"],
+["Women","Chiffon dupatta","Embroidered edge","₹499","linear-gradient(90deg,#f6b8c4,#fbd9e0,#f6b8c4)","Ethnic"],
+["Accessories","Leather belt","Genuine leather, brass buckle","₹549","linear-gradient(90deg,#5a3a22,#7c5232)","Belts"],
+["Accessories","Cotton scarf","Light and soft, unisex","₹299","repeating-linear-gradient(45deg,#1d2b53 0 10px,#f2b134 10px 14px)","Scarves"],
+["Accessories","Jute tote bag","Zip pocket, washable","₹649","repeating-linear-gradient(0deg,#c8a96b 0 4px,#b99750 4px 8px)","Bags"],
+["Accessories","Handloom stole","Hand-woven, natural dye","₹799","linear-gradient(90deg,#2f6f6a,#1d2b53)","Scarves"]];
+P.push(["Men","Denim jacket","Washed denim, two pockets","₹1,799","repeating-linear-gradient(90deg,#3c5a8a 0 3px,#46679c 3px 6px)","Jackets"],["Women","Anarkali gown","Georgette, flared, party wear","₹2,299","linear-gradient(160deg,#8e2a45,#c2415d,#f2b134)","Ethnic"],["Women","Palazzo set","Cotton top with palazzo pants","₹1,099","linear-gradient(90deg,#f2b134 0 33%,#fff 33% 66%,#2f6f6a 66%)","Sets"],["Accessories","Silk pocket square","Set of three, gift box","₹399","conic-gradient(from 45deg,#c2415d,#f2b134,#1d2b53,#c2415d)","Gifts"]);
+var O={"Silk saree":"20% off","Printed cotton kurti":"Sale","Cotton formal shirt":"Buy 2 get 1","Check casual shirt":"Buy 2 get 1","Leather belt":"₹100 off","Cotton scarf":"₹100 off","Anarkali gown":"New"};
+var cur="All",cats=["All","Men","Women","Accessories"];
+var F=document.getElementById("filters"),G=document.getElementById("grid");
+function draw(){
+ F.innerHTML="";cats.forEach(function(c){var b=document.createElement("button");b.textContent=c;b.setAttribute("aria-pressed",c===cur);b.onclick=function(){cur=c;draw()};F.appendChild(b)});
+ G.innerHTML=P.filter(function(p){return cur==="All"||p[0]===cur}).map(function(p){
+  return '<article class="item"><div class="sw" style="background:'+p[4]+'"><span>'+p[5]+'</span>'+(O[p[1]]?'<em class="tag">'+O[p[1]]+'</em>':'')+'</div><div class="b"><h3>'+p[1]+'</h3><p>'+p[2]+'</p><span class="price">'+p[3]+'</span></div></article>'}).join("");
+}
+function route(){
+ var h=(location.hash||"#home").slice(1);if(["home","products","contact"].indexOf(h)<0)h="home";
+ document.querySelectorAll(".page").forEach(function(s){s.classList.toggle("on",s.id===h)});
+ document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.dataset.p===h)});
+ window.scrollTo(0,0);
+}
+document.querySelectorAll("[data-f]").forEach(function(a){a.addEventListener("click",function(){cur=a.dataset.f;draw()})});
+document.getElementById("send").onclick=function(){
+ var n=document.getElementById("n").value.trim(),e=document.getElementById("e").value.trim(),o=document.getElementById("ok");
+ o.style.display="block";
+ o.textContent=(n&&e)?"Thank you, "+n+". We have your message and will reply soon.":"Please enter your name and a phone number or email so we can reply.";
+};
+function tick(){var d=new Date(2026,11,31,23,59,59)-new Date();if(d<0)d=0;var v=[[Math.floor(d/864e5),"days"],[Math.floor(d/36e5)%24,"hrs"],[Math.floor(d/6e4)%60,"min"],[Math.floor(d/1e3)%60,"sec"]];document.getElementById("cd").innerHTML=v.map(function(x){return"<div>"+x[0]+"<small>"+x[1]+"</small></div>"}).join("")}
+tick();setInterval(tick,1000);
+window.addEventListener("hashchange",route);draw();route();
+</script>
+</body>
+</html>
